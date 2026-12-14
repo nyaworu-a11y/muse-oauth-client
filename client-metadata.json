@@ -1,0 +1,10 @@
+{
+  "client_id": "https://raw.githubusercontent.com/nyaworu-a11y/muse-oauth-client/main/client-metadata.json",
+  "client_name": "Hiro Muse J-Quants Connector",
+  "client_uri": "https://agent.meta.ai/",
+  "redirect_uris": ["https://agent.meta.ai/api/hatch/oauth/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid email profile"
+}
